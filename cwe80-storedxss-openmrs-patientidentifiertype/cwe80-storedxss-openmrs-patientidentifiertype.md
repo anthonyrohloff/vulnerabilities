@@ -16,15 +16,15 @@ In OpenMRS version 2.4, a stored cross-site scripting (XSS) vulnerability exists
 ---
 **Steps to Reproduce**
 1. Login as user with the *System Developer* role
+
 2. Navigate to `/openmrs/admin/patients/patientIdentifierType.list` and click **Add Patient Identifier Type**
-![](add_pit.png)
+		![](assets/add_pit.png)
+
 3. Enter payload into name or description field and click **Save Identifier Type**
-![](Vulnerabilities/cwe80-storedxss-openmrs-patientidentifiertype/assets/payload.png)
+		![](assets/payload.png)
+
 4. The payload will execute immediately as well as any time `/openmrs/admin/patients/patientIdentifierType.list` is visited by any user
-
-![](name.png)
-
-![](desc.png)
+		![](assets/name.png)![](assets/desc.png)
 
 ---
 **Recommendations**

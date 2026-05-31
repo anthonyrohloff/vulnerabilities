@@ -15,16 +15,18 @@ In OpenMRS version 2.4, a stored cross-site scripting (XSS) vulnerability exists
 
 ---
 **Steps to Reproduce**
+
 1. Login as user with the *System Developer* role
+
 2. Navigate to `/openmrs/admin/hl7/hl7Source.list` and click **Add HL7 Source**
-![](Pasted%20image%2020260520173531.png)
+		![](assets/Pasted%20image%2020260520173531.png)
+
 3. Enter payload into name or description field and click **Save HL7 Source**
-![](Pasted%20image%2020260520174003.png)
+		![](assets/Pasted%20image%2020260520174003.png)
+
 4. The payload will execute immediately as well as any time `/openmrs/admin/hl7/hl7Source.list` is visited by any user
-
-![](image.png)
-
-![](Pasted%20image%2020260520174102.png)
+		![](assets/image.png)
+		![](assets/Pasted%20image%2020260520174102.png)
 
 ---
 **Recommendations**

@@ -15,33 +15,33 @@ In Samarium 0.9.6, a stored cross-site scripting (XSS) vulnerability exists in t
 
 ---
 **Steps to Reproduce**
+
 1. Login to `/dashboard` as admin
-		![[Vulnerabilities/cwe79-storedxss-samarium-paragraphlink/assets/login.png]]
+		![](assets/login.png)
 
 2. Navigate to **CMS > Posts**
-		![[Vulnerabilities/cwe79-storedxss-samarium-paragraphlink/assets/gotoposts.png]]
+		![](assets/gotoposts.png)
 
 3. Create a new post
-		![[Vulnerabilities/cwe79-storedxss-samarium-paragraphlink/assets/createnewpost.png]]
+		![](assets/createnewpost.png)
 
 4. Enter a name for the post and click **Submit**
-		![[Vulnerabilities/cwe79-storedxss-samarium-paragraphlink/assets/newpost.png]]
+		![](assets/newpost.png)
 
 5. Go to **Add content**, select **Paragraph**
-		![[addparagraph.png]]
+		![](assets/addparagraph.png)
 
 6. Click the link icon, enter `javascript:alert(document.cookie)` into the field, click **Link**, then click **Save**
-		![[Vulnerabilities/cwe79-storedxss-samarium-paragraphlink/assets/payloaddrop.png]]
+		![](assets/payloaddrop.png)
 
 7. The payload can be executed by clicking on it right away
-		![[payloadadmin.png]]
+		![](assets/payloadadmin.png)
 
 8. Navigate back to `/` and scroll to the bottom of the page, then click **Read More** on the blog post to execute the payload from the user's perspective
-		![[Vulnerabilities/cwe79-storedxss-samarium-paragraphlink/assets/openpost.png|546]]
+		![](assets/openpost.png)
 
 9. View payload execution
-		![[Vulnerabilities/cwe79-storedxss-samarium-paragraphlink/assets/payload.png]]
-
+		![](assets/payload.png)
 
 ---
 **Recommendations**

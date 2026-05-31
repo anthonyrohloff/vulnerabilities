@@ -16,29 +16,28 @@ In Samarium 0.9.6, a stored cross-site scripting (XSS) vulnerability exists in t
 ---
 **Steps to Reproduce**
 1. Login to `/dashboard` as admin
-		![[Vulnerabilities/cwe80-storedxss-samarium-header/assets/login.png]]
+		![](assets/login.png)
 
 2. Navigate to **CMS > Posts**
-		![[Vulnerabilities/cwe80-storedxss-samarium-header/assets/gotoposts.png]]
+		![](assets/gotoposts.png)
 
 3. Create a new post
-		![[Vulnerabilities/cwe80-storedxss-samarium-header/assets/createnewpost.png]]
+		![](assets/createnewpost.png)
 
 4. Enter a name for the post and click **Submit**
-		![[Vulnerabilities/cwe80-storedxss-samarium-header/assets/newpost.png]]
+		![](assets/newpost.png)
 
 5. Go to **Add content**, select **Heading**
-		![[Vulnerabilities/cwe80-storedxss-samarium-header/assets/addheading.png]]
+		![](assets/addheading.png)
 
 6. Enter payload into field: `<script>alert(1)</script>`
-		![[Vulnerabilities/cwe80-storedxss-samarium-header/assets/payloaddrop.png]]
+		![](assets/payloaddrop.png)
 
 7. Navigate back to `/` and scroll to the bottom of the page, then click **Read More** on the blog post to execute the payload
-		![[Vulnerabilities/cwe80-storedxss-samarium-header/assets/openpost.png|546]]
+		![](assets/openpost.png)
 
 8. View payload execution
-	![[Vulnerabilities/cwe80-storedxss-samarium-header/assets/payload.png]]
-
+		![](assets/payload.png)
 
 
 ---
